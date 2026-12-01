@@ -16,3 +16,9 @@ body .map-workspace .role-access-note {word-wrap:break-word;}
 #loginForm .auth-form-note {
     display: none !important;
 }
+/* Sembunyikan tombol akses tanpa akun dan disclaimer */
+#enterDemo,
+.auth-demo-entry,
+.auth-local-note {
+    display: none !important;
+}
