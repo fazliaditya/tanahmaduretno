@@ -1724,9 +1724,7 @@
       }
 
       note.textContent =
-        'Akun otomatis terisi untuk demonstrasi. ' +
-        'Akun dan unggahan bersifat lokal pada browser ' +
-        'ini, bukan autentikasi resmi.';
+        'Akun otomatis terisi untuk demonstrasi.';
     }
 
     // Memperbaiki tampilan login
