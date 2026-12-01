@@ -1,0 +1,8 @@
+TERRALOKA VERSI GITHUB + VERCEL LANGSUNG JALAN
+
+1. Ekstrak ZIP.
+2. Upload SEMUA ISI FOLDER ke root repository GitHub, termasuk index.html dan folder data.
+3. Di Vercel pilih repository, Framework: Other, Root Directory: ./, klik Deploy.
+4. Buka URL -> Buka peta -> Buka ruang peta. TANPA LOGIN ATAU DATABASE.
+
+PENTING: Ini DEMO STATIS. Login/akun online asli tidak ada. Edit/digitasi disimpan dalam browser, bukan server. Jangan mengunggah informasi pertanahan sensitif tanpa izin.

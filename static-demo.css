@@ -1,0 +1,10 @@
+/* Terraloka Vercel Static Demo */
+#showRegisterTab { display:none !important; }
+#loginForm > label, #loginForm > input, #loginForm > .password-wrap {display:none !important;}
+#loginForm { padding-top: 18px; }
+#loginForm .auth-form-note {font-size: 12px;line-height:1.7;}
+#authSubtitle {max-width: 440px;line-height:1.7;}
+#loginSubmit {margin-top:10px;}
+.auth-tabs {display:none !important;}
+#userRole {color:#8bd5f0;}
+body .map-workspace .role-access-note {word-wrap:break-word;}
