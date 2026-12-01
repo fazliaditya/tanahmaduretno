@@ -1813,3 +1813,9 @@
     editor
   };
 })();
+/* Sembunyikan tombol akses tanpa akun dan disclaimer */
+#enterDemo,
+.auth-demo-entry,
+.auth-local-note {
+    display: none !important;
+}
