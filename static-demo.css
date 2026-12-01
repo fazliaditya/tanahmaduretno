@@ -8,3 +8,11 @@
 .auth-tabs {display:none !important;}
 #userRole {color:#8bd5f0;}
 body .map-workspace .role-access-note {word-wrap:break-word;}
+/* Sembunyikan seluruh tulisan demo di halaman masuk */
+
+.login-kicker,
+.auth-story-kicker,
+#authSubtitle,
+#loginForm .auth-form-note {
+    display: none !important;
+}
