@@ -1,3 +1,5 @@
+const DEMO_EMAIL = 'demo@terraloka.local';
+const DEMO_PASSWORD = 'TerralokaDemo123!';
 'use strict';
 /* TERRALOKA DEMO STATIS. Semua API di bawah diproses lokal dalam browser.
  * BUKAN autentikasi atau penyimpanan server. Hanya untuk demo GIS publik.
