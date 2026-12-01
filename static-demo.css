@@ -22,3 +22,7 @@ body .map-workspace .role-access-note {word-wrap:break-word;}
 .auth-local-note {
     display: none !important;
 }
+/* Sembunyikan tulisan RUANG PETA · DEMO */
+.workspace-label > span {
+    display: none !important;
+}
