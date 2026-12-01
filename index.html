@@ -67,18 +67,55 @@
           <button type="button" id="showLoginTab" class="active" role="tab" aria-selected="true">Akses peta</button>
           <button type="button" id="showRegisterTab" role="tab" aria-selected="false">Buat akun</button>
         </div>
-        <form id="loginForm" class="login-card">
-          <label for="loginEmail">Alamat email</label>
-          <input id="loginEmail" type="email" autocomplete="username" placeholder="Tidak diperlukan" />
-          <label for="loginPassword">Kata sandi</label>
-          <div class="password-wrap">
-            <input id="loginPassword" type="password" autocomplete="current-password" placeholder="Tidak diperlukan" />
-            <button type="button" id="togglePassword" aria-label="Tampilkan kata sandi">Lihat</button>
-          </div>
-          <div id="loginError" class="form-error" role="alert"></div>
-          <button id="loginSubmit" class="primary-cta login-submit" type="submit">Buka ruang peta <span>↗</span></button>
-          <p class="auth-form-note">Mode demo: perubahan data hanya tersimpan di perangkat dan browser ini; tidak ada autentikasi atau database bersama.</p>
-        </form>
+        
+<form id="loginForm" class="login-card">
+
+  <label for="loginEmail">Alamat email</label>
+  <input
+    id="loginEmail"
+    type="email"
+    value="demo@terraloka.local"
+    autocomplete="off"
+    required
+  />
+
+  <label for="loginPassword">Kata sandi</label>
+  <div class="password-wrap">
+    <input
+      id="loginPassword"
+      type="password"
+      value="TerralokaDemo123!"
+      autocomplete="off"
+      required
+    />
+    <button type="button" id="togglePassword"
+      aria-label="Tampilkan kata sandi">
+      Lihat
+    </button>
+  </div>
+
+  <div id="loginError" class="form-error" role="alert"></div>
+
+  <button id="loginSubmit"
+    class="primary-cta login-submit" type="submit">
+    Masuk ke peta <span>↗</span>
+  </button>
+
+  <button type="button" id="enterDemo"
+    class="auth-demo-entry">
+    Buka Ruang Peta Tanpa Akun
+  </button>
+
+  <p class="auth-local-note">
+    Akun otomatis terisi untuk keperluan
+    demonstrasi sistem WebGIS Terraloka.
+    Akun ini digunakan untuk simulasi akses,
+    bukan autentikasi resmi.
+    Data yang diunggah hanya tersimpan
+    pada browser perangkat ini.
+  </p>
+
+</form>
         <form id="registerForm" class="login-card" hidden>
           <label for="registerName">Nama lengkap</label>
           <input id="registerName" type="text" autocomplete="name" minlength="2" maxlength="120" placeholder="Nama lengkap Anda" required />
